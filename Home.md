@@ -24,10 +24,10 @@ SOURCES:
 
 To obtain the CBTF project sources these are the four CBTF based project pages which point to the, open source, source repositories:
 
-CBTF - TBD
-Project Page: Krell Institute Contributions to CBTF - TBD
-Project Page: Argo Navis Contributions to CBTF -TBD
-Project Page: LANL Contributions to CBTF -TBD
+CBTF - https://github.com/OpenSpeedShop/cbtf
+Project Page: Krell Institute Contributions to CBTF - https://github.com/OpenSpeedShop/cbtf-krell
+Project Page: Argo Navis Contributions to CBTF - https://github.com/OpenSpeedShop/cbtf-argonavis
+Project Page: LANL Contributions to CBTF -https://github.com/OpenSpeedShop/cbtf-lanl
 
 CBTF project contains the base code for CBTF that supports creating components, component networks and the support to connect these components and component networks into sequential and distributed network tools.
 
